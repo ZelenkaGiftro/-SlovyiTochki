@@ -11,7 +11,7 @@ input.onButtonPressed(Button.A, function () {
 
 input.onButtonPressed(Button.B, function () {
     if (playerX < 4) {
-        playerX += 1
+        playerX += 1 
     }
 })
 
